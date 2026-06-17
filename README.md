@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Manraj Singh Chatha.
 
-<!--
-**ManrajSinghChatha/ManrajSinghChatha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Texas at San Antonio (UTSA) interested in software engineering, backend development, databases, and Linux systems.
 
-Here are some ideas to get you started:
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LiftSync
+  Workout tracking backend built with Node.js, Express, and PostgreSQL.
+
+- Unix Shell
+  Command-line shell written in C using fork(), execvp(), and waitpid().
+
+Technologies
+
+- C
+- Python
+- JavaScript
+- PostgreSQL
+- Node.js
+- Express
+- Linux
+- Git
+
+Currently Learning
+
+- Backend development
+- Database design
+- Operating systems
+- Software engineering fundamentals
+
+Links
+
+GitHub: github.com/ManrajSinghChatha
+LinkedIn: linkedin.com/in/manrajchatha
